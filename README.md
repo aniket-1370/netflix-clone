@@ -11,13 +11,14 @@ A Netflix-inspired responsive landing page built using **HTML5 and CSS3**. This 
 ## Screenshots
 
 ### Homepage
-![Homepage](screenshot-1.png)
+![Homepage](screenshots/Screenshot-1.png)
 
 ### Trending Movies
-![Trending](screenshot-2.png)
+![Trending](screenshots/Screenshot-2.png)
 
 ### FAQ and Footer
-![FAQ](screenshot-3.png)    
+![FAQ](screenshots/Screenshot-3.png)
+
 
 ## ✨ Features
 
