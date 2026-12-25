@@ -4,7 +4,7 @@ A Netflix-inspired responsive landing page built using **HTML5 and CSS3**. This 
 
 ## 🌐 Live Demo
 
-[View Live Website](https://aniketflix.netlify.app/)
+https://aniketflix-v1.netlify.app/
 
 ## 📸 Project Preview
 
