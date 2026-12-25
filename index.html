@@ -3,32 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netflix India – Watch TV Shows Online, Watch Movies Online</title>
+    <title>Netflix Clone – Educational Project</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- EDUCATIONAL DISCLAIMER BANNER -->
+    <div class="disclaimer-banner">
+        ⚠️ <strong>Educational Project:</strong> This is a UI clone built for learning purposes only. Not affiliated with Netflix. No data is collected or stored.
+    </div>
     <div class="main">
         <nav>
-            <span><img width="53" src="assets/images/logo.svg" alt=""></span>
+            <!-- Replaced official logo  -->
+            <span class="brand-logo">NETFLIX CLONE</span>
             <div>
                 <button class="btn">English</button>
-                <button class="btn btn-red-sm">Sign In</button>
+                <button class="btn btn-red-sm">Sign In (Demo)</button>
             </div>
         </nav>
         <div class="box"></div>
         <div class="hero">
             <span>Unlimited movies, shows, and more</span>
             <span>Starts at ₹149. Cancel at any time.</span>
-            <span>Ready to watch? Enter your email to create or restart your membership.</span>
+            <span>Ready to watch? (Demo only – enter a dummy email)</span>
             <div class="hero-buttons">
-                <input type="text" placeholder="Email Address">
-                <button class="btn btn-red">Get Started &gt;</button>
+                <input type="email" placeholder="Demo Email " disabled>
+                <button class="btn btn-red" type="button">Get Started &gt;</button>
             </div>
+            <small style="color: #aaa; font-size: 12px; margin-top: 5px;">* This form is inactive and does not collect any information.</small>
         </div>
         <div class="separation"></div>
     </div>
 
-    <!--- TRENDING NOW SECTION  -->
+    <!-- TRENDING NOW SECTION -->
     <section class="trending">
         <h2>Trending Now</h2>
         <div class="movie-container">
@@ -97,17 +103,17 @@
             <span>Enjoy on your TV</span>
             <span>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</span>
         </div>
-
         <div class="secImg">
-            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="TV mockup">
             <video src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/video-tv-in-0819.m4v"
                 autoplay loop muted playsinline></video>
         </div>
     </section>
     <div class="separation"></div>
+
     <section class="first second">
         <div class="secImg">
-            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg" alt="">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg" alt="Mobile mockup">
         </div>
         <div>
             <span>Download your shows to watch offline</span>
@@ -121,18 +127,18 @@
             <span>Watch everywhere</span>
             <span>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</span>
         </div>
-
         <div class="secImg">
-            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="Devices mockup">
             <video src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/video-devices-in.m4v"
                 autoplay loop muted playsinline></video>
         </div>
     </section>
     <div class="separation"></div>
+
     <section class="first second">
         <div class="secImg">
             <img src="https://occ-0-2849-3646.1.nflxso.net/dnm/api/v6/19OhWN2dO19C9txTON9tvTFtefw/AAAABVr8nYuAg0xDpXDv0VI9HUoH7r2aGp4TKRCsKNQrMwxzTtr-NlwOHeS8bCI2oeZddmu3nMYr3j9MjYhHyjBASb1FaOGYZNYvPBCL.png?r=54d"
-                alt="">
+                alt="Kids profile">
         </div>
         <div>
             <span>Create profiles for kids</span>
@@ -177,36 +183,37 @@
 
     <footer>
         <div class="questions">
-            Questions? Call 000-800-919-1694
+            Questions? Call 000-800-919-1694 (Dummy Number)
         </div>
         <div class="footer">
             <div class="footer-item">
-                <a href="faq">Investor Relations</a>
-                <a href="faq">Jobs</a>
-                <a href="faq">Ways to Watch</a>
-                <a href="faq">Terms of Use</a>
-            </div>
-
-            <div class="footer-item">
-                <a href="faq">Help Centre</a>
-                <a href="faq">Account</a>
-                <a href="faq">Speed Test</a>
-                <a href="faq">Legal Notices</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Jobs</a>
+                <a href="#">Ways to Watch</a>
+                <a href="#">Terms of Use</a>
             </div>
             <div class="footer-item">
-                <a href="faq">Media Centre</a>
-                <a href="faq">Privacy</a>
-                <a href="faq">Cookie Preferences</a>
-                <a href="faq">Corporate</a>
+                <a href="#">Help Centre</a>
+                <a href="#">Account</a>
+                <a href="#">Speed Test</a>
+                <a href="#">Legal Notices</a>
             </div>
-
             <div class="footer-item">
-                <a href="faq">Contact Us</a>
-                <a href="faq">Speed Test</a>
-                <a href="faq">Legal Notices</a>
-                <a href="faq">Only on Netflix</a>
+                <a href="#">Media Centre</a>
+                <a href="#">Privacy</a>
+                <a href="#">Cookie Preferences</a>
+                <a href="#">Corporate</a>
+            </div>
+            <div class="footer-item">
+                <a href="#">Contact Us</a>
+                <a href="#">Speed Test</a>
+                <a href="#">Legal Notices</a>
+                <a href="#">Only on Netflix</a>
             </div>
         </div>
+        <p class="disclaimer">
+            This is an educational/practice clone project. Not affiliated with Netflix. All trademarks and images belong to their respective owners. No real data is collected.
+        </p>
     </footer>
 </body>
 </html>
